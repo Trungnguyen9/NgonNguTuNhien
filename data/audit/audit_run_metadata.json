@@ -1,0 +1,33 @@
+{
+  "audited_splits": [
+    "train",
+    "validation",
+    "test"
+  ],
+  "original_sha256": {
+    "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\raw\\train.csv": "aa399206c5e804a8ce7f6daac34a26c49b9441e540de771d175dfaf3a21a771c",
+    "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\raw\\validation.csv": "c3b5450cc61fe557079ebbed081c5dc88f884111974e559da138ef9994853d72",
+    "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\raw\\test.csv": "7d35c77efb271ca2c7b8a108dd38716acb4b3f5c3cb14c7a8efdf8888f2479b9"
+  },
+  "row_counts": {
+    "train": 8860,
+    "validation": 1106,
+    "test": 1096
+  },
+  "suspicious_counts": {
+    "MEDIUM": 2369
+  },
+  "suspicious_total": 2369,
+  "duplicate_rows": 0,
+  "model_prediction_sources": [
+    "tfidf_cosine",
+    "tfidf_svm",
+    "phobert"
+  ],
+  "after_sha256": {
+    "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\raw\\train.csv": "aa399206c5e804a8ce7f6daac34a26c49b9441e540de771d175dfaf3a21a771c",
+    "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\raw\\validation.csv": "c3b5450cc61fe557079ebbed081c5dc88f884111974e559da138ef9994853d72",
+    "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\raw\\test.csv": "7d35c77efb271ca2c7b8a108dd38716acb4b3f5c3cb14c7a8efdf8888f2479b9"
+  },
+  "source_files_unchanged": true
+}

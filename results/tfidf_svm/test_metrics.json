@@ -2,48 +2,48 @@
   "model_name": "TF-IDF + SVM",
   "split": "test",
   "num_samples": 1096,
-  "accuracy": 0.744526,
-  "precision": 0.707165,
-  "recall": 0.831502,
-  "f1_score": 0.76431,
-  "macro_f1": 0.742713,
+  "accuracy": 0.708942,
+  "precision": 0.646452,
+  "recall": 0.917582,
+  "f1_score": 0.758516,
+  "macro_f1": 0.696135,
   "confusion_matrix": [
     [
-      362,
-      188
+      276,
+      274
     ],
     [
-      92,
-      454
+      45,
+      501
     ]
   ],
   "classification_report_dict": {
     "Non-paraphrase": {
-      "precision": 0.7973568281938326,
-      "recall": 0.6581818181818182,
-      "f1-score": 0.7211155378486056,
+      "precision": 0.8598130841121495,
+      "recall": 0.5018181818181818,
+      "f1-score": 0.6337543053960965,
       "support": 550.0
     },
     "Paraphrase": {
-      "precision": 0.7071651090342679,
-      "recall": 0.8315018315018315,
-      "f1-score": 0.7643097643097643,
+      "precision": 0.6464516129032258,
+      "recall": 0.9175824175824175,
+      "f1-score": 0.7585162755488266,
       "support": 546.0
     },
-    "accuracy": 0.7445255474452555,
+    "accuracy": 0.708941605839416,
     "macro avg": {
-      "precision": 0.7522609686140502,
-      "recall": 0.7448418248418249,
-      "f1-score": 0.7427126510791849,
+      "precision": 0.7531323485076877,
+      "recall": 0.7097002997002997,
+      "f1-score": 0.6961352904724616,
       "support": 1096.0
     },
     "weighted avg": {
-      "precision": 0.7524255520431735,
-      "recall": 0.7445255474452555,
-      "f1-score": 0.7426338294980515,
+      "precision": 0.7535216942580689,
+      "recall": 0.708941605839416,
+      "f1-score": 0.6959076226437156,
       "support": 1096.0
     }
   },
-  "classification_report_text": "                precision    recall  f1-score   support\n\nNon-paraphrase     0.7974    0.6582    0.7211       550\n    Paraphrase     0.7072    0.8315    0.7643       546\n\n      accuracy                         0.7445      1096\n     macro avg     0.7523    0.7448    0.7427      1096\n  weighted avg     0.7524    0.7445    0.7426      1096\n",
-  "best_C": 0.1
+  "classification_report_text": "                precision    recall  f1-score   support\n\nNon-paraphrase     0.8598    0.5018    0.6338       550\n    Paraphrase     0.6465    0.9176    0.7585       546\n\n      accuracy                         0.7089      1096\n     macro avg     0.7531    0.7097    0.6961      1096\n  weighted avg     0.7535    0.7089    0.6959      1096\n",
+  "best_C": 0.5
 }

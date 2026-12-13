@@ -1,11 +1,11 @@
 Model: PhoBERT Fine-tuned | Split: test | Samples: 1096
-Accuracy: 0.9498 | Precision: 0.9555 | Recall: 0.9432 | F1: 0.9493 | Macro F1: 0.9498
+Accuracy: 0.8668 | Precision: 0.8106 | Recall: 0.9560 | F1: 0.8773 | Macro F1: 0.8658
 
                 precision    recall  f1-score   support
 
-Non-paraphrase     0.9443    0.9564    0.9503       550
-    Paraphrase     0.9555    0.9432    0.9493       546
+Non-paraphrase     0.9469    0.7782    0.8543       550
+    Paraphrase     0.8106    0.9560    0.8773       546
 
-      accuracy                         0.9498      1096
-     macro avg     0.9499    0.9498    0.9498      1096
-  weighted avg     0.9499    0.9498    0.9498      1096
+      accuracy                         0.8668      1096
+     macro avg     0.8787    0.8671    0.8658      1096
+  weighted avg     0.8790    0.8668    0.8658      1096

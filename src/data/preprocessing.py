@@ -244,7 +244,7 @@ def preprocess_dataframe(
     return out_df, stats
 
 
-def run_preprocessing_pipeline(force_reprocess: bool = False) -> Dict[str, pd.DataFrame]:
+def run_preprocessing_pipeline(force_reprocess: bool = False, source_dir: Optional[Path] = None) -> Dict[str, pd.DataFrame]:
     """Chạy toàn bộ pipeline tiền xử lý và lưu kết quả vào data/processed/."""
     ensure_project_directories()
     cfg = get_config()
@@ -257,10 +257,20 @@ def run_preprocessing_pipeline(force_reprocess: bool = False) -> Dict[str, pd.Da
             logger.info("Đã có dữ liệu tiền xử lý hợp lệ tại %s, bỏ qua xử lý lại.", PROCESSED_DATA_DIR)
             return {s: pd.read_parquet(PROCESSED_DATA_DIR / f"{s}.parquet") for s in ("train", "validation", "test")}
 
-    try:
-        raw_splits = load_raw_splits_from_disk(RAW_DATA_DIR)
-    except FileNotFoundError:
-        raw_splits = download_and_save_raw_dataset()
+    if source_dir is not None:
+        logger.info("Đọc dữ liệu đã duyệt từ thư mục: %s", source_dir)
+        raw_splits = {}
+        for split_name in ("train", "validation", "test"):
+            csv_path = Path(source_dir) / f"{split_name}.csv"
+            if not csv_path.exists():
+                raise FileNotFoundError(f"Thiếu CSV đã duyệt: {csv_path}")
+            raw_splits[split_name] = pd.read_csv(csv_path)
+    else:
+        logger.info("Tải dữ liệu thô từ các nguồn gốc...")
+        try:
+            raw_splits = load_raw_splits_from_disk(RAW_DATA_DIR)
+        except FileNotFoundError:
+            raw_splits = download_and_save_raw_dataset()
 
     ds_cfg = cfg.data.get("dataset", {})
     prep_cfg = cfg.data.get("preprocessing", {})
@@ -310,6 +320,8 @@ def run_preprocessing_pipeline(force_reprocess: bool = False) -> Dict[str, pd.Da
         logger.info("Đã lưu split '%s' đã tiền xử lý (%d mẫu) -> %s", norm_split_name, len(proc_df), out_parquet)
 
     metadata = {
+        "source_dir": str(source_dir) if source_dir is not None else str(RAW_DATA_DIR),
+        "reviewed_labels_applied": source_dir is not None,
         "hf_name": ds_cfg.get("hf_name", "ngwgsang/ViePAWS"),
         "columns_used": {
             "sentence1": sent1_col,

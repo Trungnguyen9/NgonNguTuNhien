@@ -1,11 +1,11 @@
 Model: TF-IDF + Cosine Similarity | Split: validation | Samples: 1106
-Accuracy: 0.4937 | Precision: 0.4914 | Recall: 0.9982 | F1: 0.6585 | Macro F1: 0.3398
+Accuracy: 0.5769 | Precision: 0.5761 | Recall: 1.0000 | F1: 0.7310 | Macro F1: 0.3698
 
                 precision    recall  f1-score   support
 
-Non-paraphrase     0.8571    0.0106    0.0210       565
-    Paraphrase     0.4914    0.9982    0.6585       541
+Non-paraphrase     1.0000    0.0043    0.0085       470
+    Paraphrase     0.5761    1.0000    0.7310       636
 
-      accuracy                         0.4937      1106
-     macro avg     0.6742    0.5044    0.3398      1106
-  weighted avg     0.6782    0.4937    0.3328      1106
+      accuracy                         0.5769      1106
+     macro avg     0.7880    0.5021    0.3698      1106
+  weighted avg     0.7562    0.5769    0.4240      1106
