@@ -1,0 +1,49 @@
+{
+  "model_name": "PhoBERT Fine-tuned",
+  "split": "validation",
+  "num_samples": 1106,
+  "accuracy": 0.929476,
+  "precision": 0.929499,
+  "recall": 0.926063,
+  "f1_score": 0.927778,
+  "macro_f1": 0.929437,
+  "confusion_matrix": [
+    [
+      527,
+      38
+    ],
+    [
+      40,
+      501
+    ]
+  ],
+  "classification_report_dict": {
+    "Non-paraphrase": {
+      "precision": 0.9294532627865961,
+      "recall": 0.9327433628318584,
+      "f1-score": 0.931095406360424,
+      "support": 565.0
+    },
+    "Paraphrase": {
+      "precision": 0.9294990723562152,
+      "recall": 0.9260628465804066,
+      "f1-score": 0.9277777777777778,
+      "support": 541.0
+    },
+    "accuracy": 0.9294755877034359,
+    "macro avg": {
+      "precision": 0.9294761675714056,
+      "recall": 0.9294031047061325,
+      "f1-score": 0.9294365920691009,
+      "support": 1106.0
+    },
+    "weighted avg": {
+      "precision": 0.9294756705417173,
+      "recall": 0.9294755877034359,
+      "f1-score": 0.9294725880392563,
+      "support": 1106.0
+    }
+  },
+  "classification_report_text": "                precision    recall  f1-score   support\n\nNon-paraphrase     0.9295    0.9327    0.9311       565\n    Paraphrase     0.9295    0.9261    0.9278       541\n\n      accuracy                         0.9295      1106\n     macro avg     0.9295    0.9294    0.9294      1106\n  weighted avg     0.9295    0.9295    0.9295      1106\n",
+  "best_epoch": 5
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "Mô hình": "TF-IDF + Cosine Similarity",
+    "model_key": "tfidf_cosine",
+    "Accuracy": 0.501825,
+    "Precision": 0.5,
+    "Recall": 0.996337,
+    "F1-score": 0.665851,
+    "Macro F1": 0.343678
+  },
+  {
+    "Mô hình": "TF-IDF + SVM",
+    "model_key": "tfidf_svm",
+    "Accuracy": 0.744526,
+    "Precision": 0.707165,
+    "Recall": 0.831502,
+    "F1-score": 0.76431,
+    "Macro F1": 0.742713
+  },
+  {
+    "Mô hình": "PhoBERT Fine-tuned",
+    "model_key": "phobert",
+    "Accuracy": 0.949818,
+    "Precision": 0.955473,
+    "Recall": 0.943223,
+    "F1-score": 0.949309,
+    "Macro F1": 0.949812
+  }
+]

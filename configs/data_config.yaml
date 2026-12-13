@@ -1,0 +1,22 @@
+# Cấu hình dữ liệu cho dự án VietPara (đã xác nhận theo schema thực tế của ngwgsang/ViePAWS)
+dataset:
+  hf_name: "ngwgsang/ViePAWS"
+  sentence1_col: "sentence1"
+  sentence2_col: "sentence2"
+  label_col: "label"
+  id_col: "id"
+  type_col: "type"
+  validation_split_ratio: 0.1
+  random_seed: 42
+
+preprocessing:
+  unicode_normalization: "NFC"
+  lowercase_for_tfidf: true
+  lowercase_for_phobert: false
+  use_word_segmentation_tfidf: true
+  use_word_segmentation_phobert: true
+  remove_empty_or_null: true
+  remove_duplicates: false
+  # Tuyệt đối giữ nguyên dấu tiếng Việt và từ phủ định (không, chẳng, chưa, ...)
+  preserve_diacritics: true
+  remove_stopwords: false

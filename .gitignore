@@ -1,0 +1,38 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data & Model Artifacts (large binaries)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/tfidf_cosine/*
+!models/tfidf_cosine/.gitkeep
+models/tfidf_svm/*
+!models/tfidf_svm/.gitkeep
+models/phobert/*
+!models/phobert/.gitkeep
+
+# Logs & HuggingFace cache
+logs/
+*.log
+.hf_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+

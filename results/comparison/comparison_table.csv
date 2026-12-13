@@ -1,0 +1,4 @@
+﻿Mô hình,model_key,Accuracy,Precision,Recall,F1-score,Macro F1
+TF-IDF + Cosine Similarity,tfidf_cosine,0.501825,0.5,0.996337,0.665851,0.343678
+TF-IDF + SVM,tfidf_svm,0.744526,0.707165,0.831502,0.76431,0.742713
+PhoBERT Fine-tuned,phobert,0.949818,0.955473,0.943223,0.949309,0.949812
