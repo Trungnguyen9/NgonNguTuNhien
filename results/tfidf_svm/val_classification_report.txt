@@ -1,11 +1,11 @@
 Model: TF-IDF + SVM | Split: validation | Samples: 1106
-Accuracy: 0.7215 | Precision: 0.6812 | Recall: 0.8096 | F1: 0.7399 | Macro F1: 0.7201
+Accuracy: 0.7441 | Precision: 0.7248 | Recall: 0.8947 | F1: 0.8008 | Macro F1: 0.7215
 
                 precision    recall  f1-score   support
 
-Non-paraphrase     0.7775    0.6372    0.7004       565
-    Paraphrase     0.6812    0.8096    0.7399       541
+Non-paraphrase     0.7913    0.5404    0.6422       470
+    Paraphrase     0.7248    0.8947    0.8008       636
 
-      accuracy                         0.7215      1106
-     macro avg     0.7294    0.7234    0.7201      1106
-  weighted avg     0.7304    0.7215    0.7197      1106
+      accuracy                         0.7441      1106
+     macro avg     0.7581    0.7175    0.7215      1106
+  weighted avg     0.7531    0.7441    0.7334      1106

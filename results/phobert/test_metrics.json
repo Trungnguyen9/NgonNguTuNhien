@@ -2,49 +2,49 @@
   "model_name": "PhoBERT Fine-tuned",
   "split": "test",
   "num_samples": 1096,
-  "accuracy": 0.949818,
-  "precision": 0.955473,
-  "recall": 0.943223,
-  "f1_score": 0.949309,
-  "macro_f1": 0.949812,
+  "accuracy": 0.866788,
+  "precision": 0.810559,
+  "recall": 0.956044,
+  "f1_score": 0.877311,
+  "macro_f1": 0.865801,
   "confusion_matrix": [
     [
-      526,
-      24
+      428,
+      122
     ],
     [
-      31,
-      515
+      24,
+      522
     ]
   ],
   "classification_report_dict": {
     "Non-paraphrase": {
-      "precision": 0.9443447037701975,
-      "recall": 0.9563636363636364,
-      "f1-score": 0.950316169828365,
+      "precision": 0.9469026548672567,
+      "recall": 0.7781818181818182,
+      "f1-score": 0.8542914171656687,
       "support": 550.0
     },
     "Paraphrase": {
-      "precision": 0.9554730983302412,
-      "recall": 0.9432234432234432,
-      "f1-score": 0.9493087557603687,
+      "precision": 0.8105590062111802,
+      "recall": 0.9560439560439561,
+      "f1-score": 0.8773109243697479,
       "support": 546.0
     },
-    "accuracy": 0.9498175182481752,
+    "accuracy": 0.8667883211678832,
     "macro avg": {
-      "precision": 0.9499089010502193,
-      "recall": 0.9497935397935398,
-      "f1-score": 0.9498124627943668,
+      "precision": 0.8787308305392184,
+      "recall": 0.8671128871128871,
+      "f1-score": 0.8658011707677082,
       "support": 1096.0
     },
     "weighted avg": {
-      "precision": 0.9498885937608762,
-      "recall": 0.9498175182481752,
-      "f1-score": 0.9498143011412064,
+      "precision": 0.8789796328177879,
+      "recall": 0.8667883211678832,
+      "f1-score": 0.8657591643677008,
       "support": 1096.0
     }
   },
-  "classification_report_text": "                precision    recall  f1-score   support\n\nNon-paraphrase     0.9443    0.9564    0.9503       550\n    Paraphrase     0.9555    0.9432    0.9493       546\n\n      accuracy                         0.9498      1096\n     macro avg     0.9499    0.9498    0.9498      1096\n  weighted avg     0.9499    0.9498    0.9498      1096\n",
+  "classification_report_text": "                precision    recall  f1-score   support\n\nNon-paraphrase     0.9469    0.7782    0.8543       550\n    Paraphrase     0.8106    0.9560    0.8773       546\n\n      accuracy                         0.8668      1096\n     macro avg     0.8787    0.8671    0.8658      1096\n  weighted avg     0.8790    0.8668    0.8658      1096\n",
   "best_epoch": 5,
-  "total_train_seconds": 1100.63
+  "total_train_seconds": 929.94
 }

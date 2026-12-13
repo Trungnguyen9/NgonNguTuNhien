@@ -1,0 +1,59 @@
+{
+  "splits": {
+    "train": {
+      "source_rows": 8860,
+      "review_rows": 1822,
+      "rows_applied": 1822,
+      "labels_actually_changed": 663,
+      "label_distribution_before": {
+        "1": 4448,
+        "0": 4412
+      },
+      "label_distribution_after": {
+        "1": 5111,
+        "0": 3749
+      },
+      "output": "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\reviewed\\train.csv",
+      "output_sha256": "788721c077e53a276f670fc1da6dfa6c374d9c3f8d5f3f34063a635f9791e969"
+    },
+    "validation": {
+      "source_rows": 1106,
+      "review_rows": 222,
+      "rows_applied": 222,
+      "labels_actually_changed": 95,
+      "label_distribution_before": {
+        "0": 565,
+        "1": 541
+      },
+      "label_distribution_after": {
+        "1": 636,
+        "0": 470
+      },
+      "output": "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\reviewed\\validation.csv",
+      "output_sha256": "6bfd7be92cc00834a0cb18da2053c90066c3d3c842b4e7ed4659ba95509e0454"
+    },
+    "test": {
+      "source_rows": 1096,
+      "review_rows": 0,
+      "rows_applied": 0,
+      "labels_actually_changed": 0,
+      "label_distribution_before": {
+        "0": 550,
+        "1": 546
+      },
+      "label_distribution_after": {
+        "0": 550,
+        "1": 546
+      },
+      "output": "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\reviewed\\test.csv",
+      "output_sha256": "5076f81615a7f7208cb56ae4327915fc7b67bce43fdd9a9ed83188600adf5c6d"
+    }
+  },
+  "review_rows": 2369,
+  "original_raw_sha256": {
+    "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\raw\\train.csv": "aa399206c5e804a8ce7f6daac34a26c49b9441e540de771d175dfaf3a21a771c",
+    "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\raw\\validation.csv": "c3b5450cc61fe557079ebbed081c5dc88f884111974e559da138ef9994853d72",
+    "E:\\Tai_lieu\\HK1_2026-2027\\xu_ly_ngon_ngu\\final\\code\\data\\raw\\test.csv": "7d35c77efb271ca2c7b8a108dd38716acb4b3f5c3cb14c7a8efdf8888f2479b9"
+  },
+  "source_raw_files_unchanged": true
+}
